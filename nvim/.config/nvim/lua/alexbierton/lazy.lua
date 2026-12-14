@@ -451,7 +451,6 @@ require("lazy").setup({
 					"black",
 					"mypy",
 					"ruff",
-					"gofmt",
 					"goimports-reviser",
 					"golangci-lint",
 					"gomodifytags",
